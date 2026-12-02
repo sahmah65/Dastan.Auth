@@ -1,0 +1,23 @@
+# Build/IDE output
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.user
+*.suo
+TestResults/
+artifacts/
+coverage*/
+# Local secrets and certificates
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+appsettings.Local.json
+secrets.json
+# OS metadata
+.DS_Store
+Thumbs.db

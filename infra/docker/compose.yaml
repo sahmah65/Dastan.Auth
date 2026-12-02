@@ -1,0 +1,38 @@
+name: dastan-auth-dev
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: dastan_auth
+      POSTGRES_USER: dastan_dev
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in infra/docker/.env}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-15432}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+  redis:
+    image: redis:8
+    profiles: [cache]
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-}
+    command:
+      - sh
+      - -ec
+      - |
+        test -n "$$REDIS_PASSWORD" || { echo 'Set REDIS_PASSWORD before enabling cache' >&2; exit 1; }
+        exec docker-entrypoint.sh redis-server --requirepass "$$REDIS_PASSWORD" --save '' --appendonly no
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-16379}:6379"
+    healthcheck:
+      test: ["CMD-SHELL", 'REDISCLI_AUTH="$$REDIS_PASSWORD" redis-cli ping | grep -qx PONG']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  postgres-data:

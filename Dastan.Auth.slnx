@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Dastan.Auth.Authentication.Contracts/Dastan.Auth.Authentication.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Dastan.Auth.Authentication.Contracts.UnitTests/Dastan.Auth.Authentication.Contracts.UnitTests.csproj" />
+  </Folder>
+</Solution>
