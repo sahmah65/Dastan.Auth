@@ -1,4 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Dastan.Auth.Identity.Contracts\Dastan.Auth.Identity.Contracts.csproj" />
+  </ItemGroup>
   <PropertyGroup>
     <IsPackable>true</IsPackable>
   </PropertyGroup>

@@ -94,6 +94,12 @@
         }
       },
       "dastan.auth.authentication.contracts": {
+        "type": "Project",
+        "dependencies": {
+          "Dastan.Auth.Identity.Contracts": "[1.0.0, )"
+        }
+      },
+      "dastan.auth.identity.contracts": {
         "type": "Project"
       }
     }

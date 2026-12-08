@@ -1,8 +1,60 @@
 <Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/README.md" />
+  </Folder>
+  <Folder Name="/docs/adr/">
+    <File Path="docs/adr/ADR-0001-simplicity-and-progressive-capabilities.md" />
+    <File Path="docs/adr/ADR-0002-embedded-first.md" />
+    <File Path="docs/adr/ADR-0003-identity-and-provider-capabilities.md" />
+    <File Path="docs/adr/ADR-0004-explicit-policy-restrictions.md" />
+    <File Path="docs/adr/ADR-0005-rule-authoring-boundary.md" />
+    <File Path="docs/adr/ADR-0006-authentication-lifecycle-separation.md" />
+    <File Path="docs/adr/ADR-0007-architecture-as-code.md" />
+    <File Path="docs/adr/ADR-0008-modular-vertical-slices.md" />
+    <File Path="docs/adr/ADR-0009-documentation-and-test-gates.md" />
+    <File Path="docs/adr/ADR-0010-isolated-development-dependencies.md" />
+    <File Path="docs/adr/ADR-0011-dotnet-and-contract-bootstrap.md" />
+    <File Path="docs/adr/ADR-0013 — Dastan.Colloquy Integration Boundary.md" />
+    <File Path="docs/adr/ADR-0014-provider-identity-and-configuration-boundary.md" />
+    <File Path="docs/adr/ADR-0015-globalization-localization-and-calendar-semantics.md" />
+    <File Path="docs/adr/README.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/">
+    <File Path="docs/architecture/c4-model.md" />
+    <File Path="docs/architecture/solution-structure.md" />
+  </Folder>
+  <Folder Name="/docs/design/">
+    <File Path="docs/design/operation-policy.md" />
+  </Folder>
+  <Folder Name="/docs/design/authentication/">
+    <File Path="docs/design/authentication/authentication-phase-01.md" />
+    <File Path="docs/design/authentication/authentication.md" />
+    <File Path="docs/design/authentication/providers.md" />
+  </Folder>
+  <Folder Name="/docs/security/">
+    <File Path="docs/security/authentication-validation.md" />
+  </Folder>
+  <Folder Name="/infra/" />
+  <Folder Name="/infra/docker/">
+    <File Path="infra/docker/.env.example" />
+    <File Path="infra/docker/compose.yaml" />
+    <File Path="infra/docker/README.md" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="README.md" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Dastan.Auth.Authentication.Contracts/Dastan.Auth.Authentication.Contracts.csproj" />
+    <Project Path="src/Dastan.Auth.Identity.Contracts/Dastan.Auth.Identity.Contracts.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Dastan.Auth.Authentication.Contracts.UnitTests/Dastan.Auth.Authentication.Contracts.UnitTests.csproj" />
+    <Project Path="tests/Dastan.Auth.Identity.Contracts.UnitTests/Dastan.Auth.Identity.Contracts.UnitTests.csproj" />
   </Folder>
 </Solution>
