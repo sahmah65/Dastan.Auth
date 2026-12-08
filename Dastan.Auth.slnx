@@ -14,24 +14,69 @@
     <File Path="docs/adr/ADR-0009-documentation-and-test-gates.md" />
     <File Path="docs/adr/ADR-0010-isolated-development-dependencies.md" />
     <File Path="docs/adr/ADR-0011-dotnet-and-contract-bootstrap.md" />
+    <File Path="docs/adr/ADR-0012 — Central Package and Dependency Governance.md" />
     <File Path="docs/adr/ADR-0013 — Dastan.Colloquy Integration Boundary.md" />
     <File Path="docs/adr/ADR-0014-provider-identity-and-configuration-boundary.md" />
     <File Path="docs/adr/ADR-0015-globalization-localization-and-calendar-semantics.md" />
+    <File Path="docs/adr/ADR-0016-capability-oriented-provider-contracts.md" />
+    <File Path="docs/adr/ADR-0017-configuration-validation-and-safe-activation.md" />
+    <File Path="docs/adr/ADR-0018-optional-security-process-coordination.md" />
+    <File Path="docs/adr/ADR-0019-semantic-identifiers-and-constant-governance.md" />
+    <File Path="docs/adr/ADR-0020-hierarchical-architecture-documentation.md" />
     <File Path="docs/adr/README.md" />
   </Folder>
   <Folder Name="/docs/architecture/">
     <File Path="docs/architecture/c4-model.md" />
     <File Path="docs/architecture/solution-structure.md" />
   </Folder>
+  <Folder Name="/docs/architecture/c4/">
+    <File Path="docs/architecture/c4/README.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/01-context/">
+    <File Path="docs/architecture/c4/01-context/dastan-auth.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/02-containers/">
+    <File Path="docs/architecture/c4/02-containers/embedded-reference-profile.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/03-components/" />
+  <Folder Name="/docs/architecture/c4/03-components/administration/">
+    <File Path="docs/architecture/c4/03-components/administration/overview.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/03-components/authentication/">
+    <File Path="docs/architecture/c4/03-components/authentication/overview.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/03-components/authorization/">
+    <File Path="docs/architecture/c4/03-components/authorization/overview.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/04-code/" />
+  <Folder Name="/docs/architecture/c4/04-code/authentication/">
+    <File Path="docs/architecture/c4/04-code/authentication/capability-contracts.md" />
+    <File Path="docs/architecture/c4/04-code/authentication/provider-contracts.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/04-code/identity/">
+    <File Path="docs/architecture/c4/04-code/identity/identity-domain-contracts.md" />
+  </Folder>
+  <Folder Name="/docs/architecture/c4/dynamic/">
+    <File Path="docs/architecture/c4/dynamic/federated-browser-sign-in.md" />
+    <File Path="docs/architecture/c4/dynamic/policy-configuration-change.md" />
+  </Folder>
   <Folder Name="/docs/design/">
+    <File Path="docs/design/business-calendar-contexts.md" />
+    <File Path="docs/design/localization.md" />
     <File Path="docs/design/operation-policy.md" />
+    <File Path="docs/design/security-process-coordination.md" />
   </Folder>
   <Folder Name="/docs/design/authentication/">
     <File Path="docs/design/authentication/authentication-phase-01.md" />
     <File Path="docs/design/authentication/authentication.md" />
     <File Path="docs/design/authentication/providers.md" />
   </Folder>
+  <Folder Name="/docs/development/">
+    <File Path="docs/development/auth1-r01.md" />
+    <File Path="docs/development/workflow.md" />
+  </Folder>
   <Folder Name="/docs/security/">
+    <File Path="docs/security/authentication-capability-validation.md" />
     <File Path="docs/security/authentication-validation.md" />
   </Folder>
   <Folder Name="/infra/" />

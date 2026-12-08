@@ -33,10 +33,14 @@ public sealed class SemanticIdentifierCompatibilityTests
     [InlineData("a\u202E")]
     [InlineData("a\n")]
     public void AllIdentifierTypesRejectExistingInvalidGrammar(string value)
+
     {
-        Assert.Throws<ArgumentException>("value", () => new AuthenticationProviderTypeId(value));
-        Assert.Throws<ArgumentException>("value", () => new AuthenticationCapabilityId(value));
-        Assert.Throws<ArgumentException>("value", () => new AuthenticationProviderKitId(value));
+        Assert.Throws<ArgumentException>(
+    nameof(value),
+    () => new AuthenticationProviderTypeId(value));
+    
+        Assert.Throws<ArgumentException>(nameof(value), () => new AuthenticationCapabilityId(value));
+        Assert.Throws<ArgumentException>(nameof(value), () => new AuthenticationProviderKitId(value));
     }
 
     [Fact]
